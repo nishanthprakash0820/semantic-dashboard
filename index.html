@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+
+    <!-- Website Header -->
+    <header>
+        <h1>Enterprise Dashboard</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Dashboard</a>
+            <a href="employees.html">Employees</a>
+            <a href="reports.html">Reports</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <!-- Sidebar -->
+    <aside>
+        <h2>Menu</h2>
+        <nav aria-label="Sidebar navigation">
+            <a href="index.html">Home</a>
+            <a href="employees.html">Employee Details</a>
+            <a href="reports.html">Reports</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <section>
+            <h2>Welcome</h2>
+            <p>Welcome to your enterprise dashboard.</p>
+        </section>
+
+        <section>
+            <h2>Dashboard Statistics</h2>
+
+            <article>
+                <h3>Total Employees</h3>
+                <p>120</p>
+            </article>
+
+            <article>
+                <h3>Active Projects</h3>
+                <p>15</p>
+            </article>
+
+            <article>
+                <h3>Completed Tasks</h3>
+                <p>85</p>
+            </article>
+
+        </section>
+
+<!-- Button to open the popup -->
+<section>
+    <h2>Quick Actions</h2>
+
+    <button type="button" id="openModal">
+        View Dashboard Information
+    </button>
+</section>
+
+<!-- Modal Dialog -->
+<dialog id="myModal" aria-labelledby="modalTitle">
+
+    <h2 id="modalTitle">Dashboard Information</h2>
+
+    <p>Welcome to your Enterprise Dashboard!</p>
+
+    <p>
+        Total Employees: 120
+    </p>
+
+    <p>
+        Active Projects: 15
+    </p>
+
+    <button type="button" id="closeModal">
+        Close
+    </button>
+
+</dialog>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright 2026 Enterprise Dashboard</p>
+    </footer>
+
+
+<script>
+
+    const modal = document.getElementById("myModal");
+
+    const openButton = document.getElementById("openModal");
+
+    const closeButton = document.getElementById("closeModal");
+
+    // Open the popup
+    openButton.addEventListener("click", function() {
+        modal.showModal();
+    });
+
+    // Close the popup
+    closeButton.addEventListener("click", function() {
+        modal.close();
+    });
+
+</script>
+
+
+</body>
+</html>
